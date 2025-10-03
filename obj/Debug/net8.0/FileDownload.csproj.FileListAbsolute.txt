@@ -1,0 +1,17 @@
+C:\FileDownload\bin\Debug\net8.0\FileDownload.exe
+C:\FileDownload\bin\Debug\net8.0\FileDownload.deps.json
+C:\FileDownload\bin\Debug\net8.0\FileDownload.runtimeconfig.json
+C:\FileDownload\bin\Debug\net8.0\FileDownload.dll
+C:\FileDownload\bin\Debug\net8.0\FileDownload.pdb
+C:\FileDownload\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\FileDownload\obj\Debug\net8.0\FileDownload.csproj.AssemblyReference.cache
+C:\FileDownload\obj\Debug\net8.0\FileDownload.GeneratedMSBuildEditorConfig.editorconfig
+C:\FileDownload\obj\Debug\net8.0\FileDownload.AssemblyInfoInputs.cache
+C:\FileDownload\obj\Debug\net8.0\FileDownload.AssemblyInfo.cs
+C:\FileDownload\obj\Debug\net8.0\FileDownload.csproj.CoreCompileInputs.cache
+C:\FileDownload\obj\Debug\net8.0\FileDown.D1727533.Up2Date
+C:\FileDownload\obj\Debug\net8.0\FileDownload.dll
+C:\FileDownload\obj\Debug\net8.0\refint\FileDownload.dll
+C:\FileDownload\obj\Debug\net8.0\FileDownload.pdb
+C:\FileDownload\obj\Debug\net8.0\FileDownload.genruntimeconfig.cache
+C:\FileDownload\obj\Debug\net8.0\ref\FileDownload.dll
